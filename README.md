@@ -14,8 +14,8 @@ CLI application for tracking personal expenses with local CSV persistence.
 ## Installation
 1. Clone the repository:
 ```bash
-   git clone https://github.com/MoayadAlshehry/expense-tracker.git
-   cd expense-tracker
+git clone https://github.com/MoayadAlshehry/expense-tracker.git
+cd expense-tracker
 ```
 
 ## Usage
