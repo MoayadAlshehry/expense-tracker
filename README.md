@@ -17,7 +17,7 @@ A simple, realistic CLI expense tracker that lets you manage your personal spend
 
 No extra dependencies required! Just clone the repo and run.
 
-```bash
+```b```bash
 git clone <repo-url>
 cd expense-tracker
 ```
@@ -25,7 +25,7 @@ cd expense-tracker
 ## Usage
 
 Start the interactive CLI loop:
-```bash
+```b```bash
 python main.py
 ```
 
