@@ -1,47 +1,39 @@
-# Expense Tracker
+# Personal Expense Tracker
 
-A simple, realistic CLI expense tracker that lets you manage your personal spending. Data is securely persisted in a local CSV file.
+## Description
+CLI application for tracking personal expenses with local CSV persistence.
 
 ## Features
-- Add expenses with amount, category, and description
-- View all expenses easily
-- See a summary of your spending grouped by category
-- Delete any expense by its unique ID
-- Data persisted to a CSV file
+- Log expenses with details
+- Category filtering & monthly totals
+- Delete by ID
 
 ## Technologies
-- Python 3
-- Standard `csv` module
+- Python 3.x (Standard Library)
 
 ## Installation
-
-No extra dependencies required! Just clone the repo and run.
-
-```b```bash
-git clone <repo-url>
-cd expense-tracker
-```
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/MoayadAlshehry/expense-tracker.git
+   cd expense-tracker
+   ```
 
 ## Usage
-
-Start the interactive CLI loop:
-```b```bash
+Run the application:
+```bash
 python main.py
 ```
 
-### Example
-
-```text
-=== 💰 EXPENSE TRACKER ===
-1. Add an expense
-2. View all expenses
-3. View monthly summary
-4. Delete an expense
-5. Exit
-Select an option (1-5): 1
-```
-
 ## Project Structure
-- `main.py`: The CLI entry point and menu loop.
-- `expense.py`: Handles all data management and CSV operations.
-- `expenses.csv`: Automatically generated to store your data.
+- `main.py`: Source module/asset.
+- `expense.py`: Source module/asset.
+- `LICENSE`: MIT License.
+
+## Requirements
+- Python 3.9+
+
+## Future Improvements
+- Maintenance and enhancement updates.
+
+## License
+This project is licensed under the MIT License.
